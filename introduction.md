@@ -273,7 +273,7 @@ DOCTYPE отвечает за корректное отображение веб
 
 **Layout** - это шаблон(каркас) веб-страницы.
 
-![](images/tags_preview.png)
+![](https://github.com/garevna/wiki/blob/master/images/tags_preview.png?raw=true)
 
 
 ***
