@@ -106,7 +106,7 @@ DOCTYPE отвечает за корректное отображение веб
 
  
 
-![](https://github.com/garevna/wiki/blob/master/images/01.jpg?raw=true)
+![](https://github.com/garevna/wiki/blob/master/images/dom1.png?raw=true)
 
 -   **Предок** — элемент, который заключает в себе другие элементы. На рисунке
     предком для всех элементов является \<html\>. В то же время элемент \<body\>
