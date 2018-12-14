@@ -121,7 +121,7 @@ initial-scale:
     запросу целиком, т.е. запрос:
 
 ```css
-@media not all and (monochrome) {...}
+@media not all and (monochrome) {/* CSS-стили */;}
 ```
 
 ### :mortar_board: Тип носителя
