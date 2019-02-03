@@ -1,4 +1,4 @@
-* [Введение](Introduction)
+* [Структура документа](Introduction)
 * [Каскадные таблицы стилей](CSS-selectors)
 * [Блочная модель](CSS-block-model)
 * [Текст](CSS-text)
