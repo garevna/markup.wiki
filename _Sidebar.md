@@ -3,6 +3,7 @@
 * [Каскадные таблицы стилей](CSS-selectors)
 * [Блочная модель](CSS-block-model)
 * [Текст](CSS-text)
+* [Фон](CSS-fone)
 * [Основы CSS (часть 2)](CSS-2)
 * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
 * [Адаптивная верстка](adaptive)
