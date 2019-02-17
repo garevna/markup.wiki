@@ -1,4 +1,5 @@
 * [Структура документа](Introduction)
+    * [<img src="https://github.com/garevna/js-course/blob/master/images/google_slides.png?raw=true" height="20"/> demo](https://docs.google.com/presentation/d/1BhR5bznRLrMH0-cUqWSqnbIoYaSxgHxf6i49QJvFkys/edit?usp=sharing)
 * [Каскадные таблицы стилей](CSS-selectors)
 * [Блочная модель](CSS-block-model)
 * [Текст](CSS-text)
