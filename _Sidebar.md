@@ -10,6 +10,7 @@
 * [Блочная модель](CSS-block-model)
 * [Текст](CSS-text)
 * [Фон](CSS-fone)
+* [<img src="https://github.com/garevna/js-course/blob/master/images/google_slides.png?raw=true" height="20"/> Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
 * [Атрибут `transition`](CSS-transition)
 * [Атрибут `tranform`](CSS-tranform)
 * [Flexbox](CSS-flex)
