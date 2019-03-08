@@ -14,6 +14,7 @@
 * [Атрибут `transition`](CSS-transition)
 * [Атрибут `tranform`](CSS-tranform)
 * [Flexbox](CSS-flex)
+    * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
 * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
 * [Адаптивная верстка](adaptive)
 * [Компонентная верстка](components)
