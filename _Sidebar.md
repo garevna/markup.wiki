@@ -1,6 +1,6 @@
 [demo]: https://github.com/garevna/js-course/blob/master/images/google_slides.png?raw=true
 
-| ![][demo] | <img width="10000"/> |
+| ![][demo] | <img width="5000"/> |
 |-|-|
 
 * [<img src="https://github.com/garevna/js-course/blob/master/images/google_slides.png?raw=true" height="20"/> Всемирная паутина](https://docs.google.com/presentation/d/e/2PACX-1vSXwa8ghr_5NE2EQetTBQaVAxrv43s89jNOuXG9E2Pr5i7urEXA_OV64Z4qXidyr9RzbdMprBfkBgs_/pub?start=true&loop=true&delayms=30000)
