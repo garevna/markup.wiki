@@ -13,6 +13,7 @@
 * [<img src="https://github.com/garevna/js-course/blob/master/images/google_slides.png?raw=true" height="20"/> Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
 * [Атрибут `transition`](CSS-transition)
 * [Атрибут `tranform`](CSS-tranform)
+    * [:briefcase:](http://garevna.pp.ua/html-css/module-10/transform.html)
 * [Flexbox](CSS-flex)
     * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
     * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
