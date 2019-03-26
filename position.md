@@ -63,7 +63,3 @@ _____________________________________
 
 | [Пример](https://plnkr.co/edit/RTGMXKu9rdodtbj5rHyQ?p=preview) |
 |-|
-
-_______________________________________
-
-### [:coffee: `z-index`](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
