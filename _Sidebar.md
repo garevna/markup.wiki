@@ -29,6 +29,7 @@ ___________________________________________________________
 
 * [Блочная модель](CSS-block-model)
 * [Позиционирование](position)
+* [resize](CSS-resize)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
 * [:briefcase: Homework](hw-03)
 
