@@ -40,8 +40,8 @@ ___________________________________________________________
 
 #### Занятие 4
 
-* [Атрибут `transition`](CSS-transition)
-* [Атрибут `tranform`](CSS-tranform)
+* [Атрибут **`transition`**](CSS-transition)
+* [Атрибут **`tranform`**](CSS-tranform)
     * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
 * [:briefcase: Homework](hw-04)
 
