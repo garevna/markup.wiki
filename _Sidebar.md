@@ -39,7 +39,7 @@ ___________________________________________________________
 
 * [Атрибут `transition`](CSS-transition)
 * [Атрибут `tranform`](CSS-tranform)
-    * [:briefcase:](http://garevna.pp.ua/html-css/module-10/transform.html)
+    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
 * [:briefcase: Homework](hw-04)
 
 ___________________________________________________________
