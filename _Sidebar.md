@@ -80,6 +80,7 @@ ____________________________________________________________
 
 #### Дополнительно
 
+* [web-colors](https://garevna.github.io/wiki/colors.html)
 * [:coffee: pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
 * [Вендорные префиксы](vendors)
 * [:coffee: Видео и аудио](media-files)
