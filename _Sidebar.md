@@ -73,6 +73,7 @@ ____________________________________________________________
 
 #### Дополнительно
 
-* [:coffee: Выделение текста элементов](https://jsfiddle.net/garevna/rh5Lg75d/1/)
+* [:coffee: pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
+* [:coffee: Multiply Background](https://jsbin.com/lezecaq/edit?html,output)
 * [Вендорные префиксы](vendors)
 * [:coffee: Видео и аудио](media-files)
