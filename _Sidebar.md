@@ -40,7 +40,7 @@ ___________________________________________________________
 
 #### Занятие 4
 
-* [Внутренние ссылки](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
+* [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
 * [Атрибут **`transition`**](CSS-transition)
 * [Атрибут **`tranform`**](CSS-tranform)
     * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
