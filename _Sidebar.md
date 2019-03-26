@@ -18,11 +18,9 @@ ___________________________________________________________
 #### Занятие 2
 
 * [Каскадные таблицы стилей](CSS-selectors)
-* [:briefcase: Homework](hw-02)
-* [Блочная модель](CSS-block-model)
-* [Позиционирование](position)
 * [Текст](CSS-text)
 * [Фон](CSS-fone)
+    * [:coffee: Multiply Background](https://jsbin.com/lezecaq/edit?html,output)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
 * [:briefcase: Homework](hw-02)
 
@@ -30,32 +28,34 @@ ___________________________________________________________
 
 #### Занятие 3
 
-* [Атрибут `transition`](CSS-transition)
-* [Атрибут `tranform`](CSS-tranform)
-    * [:briefcase:](http://garevna.pp.ua/html-css/module-10/transform.html)
+* [Блочная модель](CSS-block-model)
+* [Позиционирование](position)
 * [:briefcase: Homework](hw-03)
 
 ___________________________________________________________
 
 #### Занятие 4
 
-* [Flexbox](CSS-flex)
-    * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
-    * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
+* [Атрибут `transition`](CSS-transition)
+* [Атрибут `tranform`](CSS-tranform)
+    * [:briefcase:](http://garevna.pp.ua/html-css/module-10/transform.html)
 * [:briefcase: Homework](hw-04)
 
 ___________________________________________________________
 
 #### Занятие 5
 
-* [Адаптивная верстка](adaptive)
-* [Компонентная верстка](components)
+* [Flexbox](CSS-flex)
+    * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
+    * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
 * [:briefcase: Homework](hw-05)
 
 ___________________________________________________________
 
 #### Занятие 6
 
+* [Адаптивная верстка](adaptive)
+* [Компонентная верстка](components)
 * [:briefcase: Homework](hw-06)
 
 ____________________________________________________________
@@ -75,6 +75,5 @@ ____________________________________________________________
 #### Дополнительно
 
 * [:coffee: pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
-* [:coffee: Multiply Background](https://jsbin.com/lezecaq/edit?html,output)
 * [Вендорные префиксы](vendors)
 * [:coffee: Видео и аудио](media-files)
