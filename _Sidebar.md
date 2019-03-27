@@ -81,6 +81,7 @@ ____________________________________________________________
 #### Дополнительно
 
 * [web-colors](https://garevna.github.io/wiki/colors.html)
+* [Color Picker](https://www.w3schools.com/colors/colors_picker.asp)
 * [:coffee: pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
 * [Вендорные префиксы](vendors)
 * [:coffee: Видео и аудио](media-files)
