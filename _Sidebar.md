@@ -69,6 +69,8 @@ ____________________________________________________________
 
 #### Занятие 7
 
+* [Grid Layout](https://developer.mozilla.org/ru/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
+* [Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [:briefcase: Homework](hw-07)
 
 ____________________________________________________________
