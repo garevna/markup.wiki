@@ -22,6 +22,7 @@ ___________________________________________________________
 * [Текст](CSS-text)
 * [Фон](CSS-fone)
     * [:coffee: Multiply Background](https://jsbin.com/lezecaq/edit?html,output)
+    * [:coffee: Text  Background](https://codepen.io/garevna-the-bashful/pen/bJrrMQ?editors=1100)
 * [:briefcase: Homework](hw-02)
 
 ___________________________________________________________
