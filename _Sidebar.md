@@ -78,6 +78,8 @@ ____________________________________________________________
 
 #### Занятие 8
 
+* [Препроцессоры CSS](preprocessors)
+* [<img width="70px" src="http://icecream.me/uploads/2f3b59bc089f7b32ce107dd793fabe6b.png">](https://www.sassmeister.com/)
 * [:briefcase: Homework](hw-08)
 
 ____________________________________________________________
