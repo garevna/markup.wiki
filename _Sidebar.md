@@ -90,7 +90,7 @@ ____________________________________________________________
 * [<img src="https://sass-scss.ru/assets/img/logos/logo.svg" height="20"/>](https://sass-scss.ru/guide/)
 * [<img width="70px" src="http://icecream.me/uploads/2f3b59bc089f7b32ce107dd793fabe6b.png">](https://www.sassmeister.com/)
 * [SVG]()
-    * [![cap-20]](svg-sample-1)
+    * [![cap-20 1]](svg-sample-01)
 * [:briefcase: Homework](hw-08)
 
 ____________________________________________________________
