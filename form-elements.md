@@ -12,6 +12,7 @@
     <meta charset="utf-8" />
     <title>Forms</title>
     <style>
+        
         body {
             font-family: Arial;
             font-size:12px;
@@ -27,16 +28,26 @@
             height:30px; margin:5px;
         }
         legend {
-            color:blue;
+            color:#990088;
             font-weight:bold;
             display:inline-block;
             margin-bottom:10px;
+            border: solid 1px;
+            border-radius: 3px;
+            padding: 4px 8px;
         }
         fieldset {
             border:inset 1px;
-            box-shadow: inset -4px -4px 5px rgba(0,0,0,0.5);
+            box-shadow: 3px 3px 5px rgba(0,0,0,0.5);
             padding-bottom:10px;
             float: left;
+            min-width: 200px;
+            width: max-content;
+            margin: 20px;
+        }
+        fieldset * {
+            display: block;
+            margin: 10px;
         }
     </style>
 </head>
