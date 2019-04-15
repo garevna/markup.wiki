@@ -12,17 +12,10 @@
     <meta charset="utf-8" />
     <title>Forms</title>
     <style>
-        
         body {
             font-family: Arial;
             font-size:12px;
             user-select: none;
-        }
-        select, textarea, [type="radio"], [type="date"],
-        [type="time"], [type="checkbox"]  {
-            border:inset 1px;
-            margin:10px;
-            padding:5px;
         }
         [type="color"]  {
             height:30px; margin:5px;
@@ -45,9 +38,12 @@
             width: max-content;
             margin: 20px;
         }
-        fieldset * {
+        fieldset *:not([type="radio"]):not([type="checkbox"]) {
             display: block;
             margin: 10px;
+            padding: 10px;
+            float: none;
+            border:inset 1px;
         }
     </style>
 </head>
