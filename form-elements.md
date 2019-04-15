@@ -15,6 +15,7 @@
         body {
             font-family: Arial;
             font-size:12px;
+            user-select: none;
         }
         select, textarea, [type="radio"], [type="date"],
         [type="time"], [type="checkbox"]  {
