@@ -53,7 +53,7 @@
 </head>
 <body>
     <h1>Элементы форм</h1>
-    <fieldset style="width:190px;">
+    <fieldset>
         <legend>Дата и время</legend>
         Дата: <input type="date"/><br/>
         Время: <input type="time"/>
@@ -61,7 +61,7 @@
        
     </fieldset>
     
-    <fieldset style="width:250px;">
+    <fieldset>
         <legend>Выбор животного</legend>
         
         <!--  ==================== S E L E C T ======================= -->
@@ -87,7 +87,7 @@
         <input type="radio" name="animal" value="Ягуар"/>Ягуар
     </fieldset>
     
-    <fieldset style="width:270px">
+    <fieldset>
         <legend>Выбор страны</legend>
         
         <!--  ================ C H E C K   B O X  =================== -->
@@ -97,7 +97,7 @@
         <input type="checkbox" name="country" value="Шотландия"/>Шотландия
     </fieldset>
     
-    <fieldset style="width:180px;">
+    <fieldset>
         <legend>Выбор цвета</legend>
         
         <!--  ==================== C O L O R ======================= -->
