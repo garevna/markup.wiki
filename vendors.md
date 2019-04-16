@@ -1,3 +1,6 @@
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+
 [opera]: http://garevna.pp.ua/html-css/module-01/images/compatible_opera2020.gif
 [mozilla]: http://garevna.pp.ua/html-css/module-01/images/compatible_firefox2020.gif
 [seamonkey]: http://garevna.pp.ua/html-css/module-01/images/seamonkey-logo.png
@@ -7,28 +10,28 @@
 [konqueror]: http://garevna.pp.ua/html-css/module-01/images/konqueror.gif
 [chrome]: http://garevna.pp.ua/html-css/module-01/images/compatible_chrome2020.gif
 
-## Ведорные префиксы
+## ![ico25] Ведорные префиксы
 
-**Вендор** - производитель
+###### Вендор - производитель
 
-Вендорные префиксы — это приставки к атибуту стиля (названию CSS свойства), которые добавляют производители браузеров для нестандартизированных свойств
+Вендорные префиксы — это приставки к атибуту стиля ( названию CSS свойства ), которые добавляют производители браузеров для нестандартизированных свойств
 
-Идентификаторы, которые начинаются с `-` или `_`, зарезервированы для CSS расширений браузеров
+<sup>Идентификаторы, которые начинаются с `-` или `_`, зарезервированы для CSS расширений браузеров</sup>
 
 #### Вендорные префиксы самых распространенных браузеров:
 
-| Вендорный префикс | Производитель | Браузер | Браузерный движок |
+| <sup>Вендорный префикс</sup> | <sup>Производитель</sup> | <sup>Браузер</sup> | <sup>Браузерный движок</sup> |
 |-|-|-|-|
-| -o-, -op-, -xv-| Opera Software | ![opera] Opera | Presto |
-| -moz- | Mozilla | ![mozilla] Firefox, ![seamonkey] SeaMonkey, ![camino] Camino и др. | Gecko |
-| -ms- | Microsoft | ![ie] Internet Explorer 8 | Trident |
-| -khtml- | KDE | ![safari] Safari до версии 3, ![konqueror] Konqueror и др. | KHTML |
-| -webkit- | Apple | ![safari] Safari 3+, ![chrome] Google Chrome и др. |  WebKit |
+| **`-o-`**, **`-op-`**, **`-xv-`**| <sup>Opera Software</sup> | ![opera] <sup>Opera</sup> | `Presto` |
+| **`-moz-`** | <sup>Mozilla</sup> | ![mozilla] <sup>Firefox, </sup>![seamonkey] <sup>SeaMonkey, </sup>![camino] <sup>Camino и др.</sup> | `Gecko` |
+| **`-ms-`** | <sup>Microsoft</sup> | ![ie] <sup>Internet Explorer 8</sup> | `Trident` |
+| **`-khtml-`** | <sup>KDE</sup> | ![safari] <sup>Safari до версии 3, </sup>![konqueror] <sup>Konqueror и др.</sup> | `KHTML` |
+| **`-webkit-`** | <sup>Apple</sup> | ![safari] <sup>Safari 3+, </sup>![chrome] <sup>Google Chrome и др.</sup> |  `WebKit` |
 
 `KHTML послужил основой для WebKit`
 ______________________________________________________
 
-:coffee: Пример
+#### ![cap-25] Пример
 
 ```html
 <style>
