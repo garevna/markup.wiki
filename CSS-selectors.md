@@ -12,6 +12,42 @@
 * **селектора** 
 * **блока объявления**, заключенного в фигурные скобки
 
+<table>
+  <tr>
+    <th rowspan="2"><sup><code>Селектор</code></sup></th>
+    <th colspan="5"><sup>Блок объявления стиля</sup></th>
+  </tr>
+  <tr>
+    <th></th>
+    <th><sup><code>Атрибут</code></sup></th>
+    <th>:</th>
+    <th><sup><code>Значение</code></sup></th>
+    <th>;</th>
+  </tr>
+  <tr>
+    <td><code>div</code></td>
+    <td>{</td>
+    <td colspan="4"></td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+    <td><code>color</code></td>
+    <td>:</td>
+    <td><code><em>green</em></code></td>
+    <td>;</td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+    <td><code>font-size</code></td>
+    <td>:</td>
+    <td><code><em>16px</em></code></td>
+    <td>;</td>
+  </tr>
+  <tr>
+    <td colspan="6">}</td>
+  </tr>
+</table>
+
 В блоке объявления перечисляются пары: `имя атрибута: значение атрибута`:
 
 ```css
