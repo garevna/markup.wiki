@@ -51,6 +51,7 @@ ___________________________________________________________
 #### Занятие 4
 
 * [Элементы форм](form-elements)
+* [Медиа-файлы](media-files)
 * [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
 * [Атрибут **`transition`**](CSS-transition)
 * [Атрибут **`tranform`**](CSS-tranform)
