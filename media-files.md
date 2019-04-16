@@ -1,7 +1,7 @@
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 [cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
 
-# ![ico25] media
+# ![ico25] Вставка видео- и аудио-файлов
 
 #### ![cap-25] video
 
