@@ -1,6 +1,7 @@
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 [ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
 [cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 
 # ![ico25] Блочная модель
 
@@ -26,9 +27,9 @@ ___________________________________________________
 | **pc** | <sup>пики ( 1pc = 12pt )</sup> |
 | **pt** | <sup>точки</sup> |
 
-Точка ( `pt` ) зависит от разрешения экрана
+![warn-25] Размер точки ( `pt` ) зависит от разрешения экрана
 
-| Разрешение | 1pt | ширина ( px ) | высота ( px ) |
+| <sup>Разрешение</sup> | <sup>1pt</sup> | <sup>ширина ( px )</sup> | <sup>высота ( px )</sup> |
 |:-:|:-:|:-:|:-:|
 | 1x | 1px | 1 | 1 |
 | 2x | 4px | 2 | 2 |
@@ -51,7 +52,8 @@ ______________________________________
 |-|-|
 | **%** | <sup>процент от размеров родительского блока или **_viewport_**</sup> |
 | **em** | <sup>измерение относительно высоты базового шрифта</sup> |
-| **vh** |<sup> 1vh = 1% высоты viewport</sup> |
+| **rem** | <sup>относительно размера шрифта элемента `<html>`</sup> |
+| **vh** | <sup> 1vh = 1% высоты viewport</sup> |
 | **vw** | <sup>1vw = 1% ширины viewport</sup> |
 | **vmin** | <sup>1vmin = минимум ( 1vh, 1vw )</sup> |
 
@@ -82,21 +84,29 @@ div {
 </body>
 ```
 
-#### ![cap-25] vh | vw
+#### ![cap-25] vh | vw | rem
 
 ```css
 body { margin: 0; }
 div {
-    width: 90vw;
-    height: 90vh;
-    margin: 5vh 5vw;
+    width: 50vw;
+    height: 50vh;
+    margin: 5vh 25vw;
     background-color: #ffaa0090;
+}
+figure {
+    position
+    width: 30rem;
+    height: 30rem;
+    margin: -10rem 5rem;
+    background-color: #ff00ff90;
 }
 ```
 
 ```html
 <body>
     <div></div>
+    <figure></figure>
 </body>
 ```
 
