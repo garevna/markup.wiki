@@ -298,12 +298,18 @@ p {
 </body>
 ```
 
-![](https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true)
+| ![](https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true) |
+|:-:|
 
 ________________________________________________
 
 
 #### ![cap-25] 2
+
+| ![](https://github.com/garevna/wiki/blob/master/images/vertical-align-1.png?raw=true) |
+|:-:|
+
+#### ![cap-25] 3
 
 ```html
 <table>
