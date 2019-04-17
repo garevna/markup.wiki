@@ -25,7 +25,7 @@ fieldset {
     padding: 20px;
     border: 1px inset;
     max-width: 98%;
-	margin: 30px 20px 20px 20px;
+    margin: 30px 20px 20px 20px;
     box-sizing: border-box;
 }
 
