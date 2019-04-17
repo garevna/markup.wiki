@@ -175,10 +175,10 @@ _______________________________________________________________________
 
 | Значение&nbsp;атрибута `position` | comment |
 |-|-|
-| **`static`**  | <sup>Значение по умолчанию, означает отсутствие позиционированияЭлементы отображаются последовательно один за другим в том порядке, в котором они определены в HTML-документе<br>Используется для очистки любого другого значения позиционирования</sup> |
-| :small_orange_diamond:**`relative`** | <sup>Относительно позиционированный элемент сдвигается со своего обычного места в разных направлениях относительно границ родительского контейнера, а пространство, которое он занимал, не исчезает<br>При этом такой элемент может перекрывать другое содержимое на странице</sup> |
-| :small_orange_diamond:**`absolute`** | <sup>Абсолютно позиционированный элемент удаляется из потока документа и позиционируется относительно границ содержащего его контейнера или окна браузера<br>Контейнер для абсолютно позиционированного элемента — ближайший элемент-предок, значение свойства **`position`** которого равно **_`relative`_**</sup> |
-| :small_orange_diamond:**`fixed`** | <sup>Положение элемента фиксируется относительно viewport, сам элемент при этом удаляется из основного потока документа<br>Элемент не меняет своего положения во время прокрутки страницы<br></sup> |
+| **`static`**  | <sup>Значение по умолчанию, означает отсутствие позиционирования<br/>Элементы отображаются последовательно один за другим в том порядке, в котором они определены в HTML-документе<br/>Используется для очистки любого другого значения позиционирования</sup> |
+| :small_orange_diamond:**`relative`** | <sup>Относительно позиционированный элемент сдвигается со своего обычного места в разных направлениях относительно границ родительского контейнера, а пространство, которое он занимал, не исчезает<br/>При этом такой элемент может перекрывать другое содержимое на странице</sup> |
+| :small_orange_diamond:**`absolute`** | <sup>Абсолютно позиционированный элемент удаляется из потока документа и позиционируется относительно границ содержащего его контейнера или окна браузера<br/>Контейнер для абсолютно позиционированного элемента — ближайший элемент-предок, значение свойства **`position`** которого равно **_`relative`_**</sup> |
+| :small_orange_diamond:**`fixed`** | <sup>Положение элемента фиксируется относительно viewport, сам элемент при этом удаляется из основного потока документа<br>Элемент не меняет своего положения во время прокрутки страницы<br/></sup> |
 
 :small_orange_diamond: - будут работать **top, right, bottom, left**
 
@@ -242,9 +242,7 @@ _____________________________________________________________________________
 
 ###### font-size / line-height
 
-Свойство задаёт расстояние между базовыми линиями строк текста, определяя
-величину, на которую увеличивается или уменьшается высота блока каждого
-элемента.
+Свойство задаёт расстояние между базовыми линиями строк текста, определяя величину, на которую увеличивается или уменьшается высота блока каждого элемента
 
 ```css
 h1 {
@@ -262,6 +260,8 @@ ______________________________________________________
 ![warn-25] Применяется только к строчным элементам, ячейкам таблиц, изображениям и полям форм
 
 ![warn-25] Не выравнивает содержимое блочного элемента
+
+#### ![cap-25] 1
 
 ```css
 * { box-sizing: border-box; }
@@ -299,6 +299,49 @@ p {
 ```
 
 ![](https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true)
+
+________________________________________________
+
+
+#### ![cap-25] 2
+
+```html
+<table>
+   <thead>
+      <tr>
+         <th width="150" scope="col">top</th>
+         <th width="170" scope="col">middle</th>
+         <th width="170" scope="col">bottom</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="vertical-align:top">
+             vertical-align:top
+         </td>
+         <td style="vertical-align:middle">
+             vertical-align:middle
+         </td>
+         <td style="vertical-align: bottom;">
+             vertical-align:bottom
+         </td>
+         <td>
+             If the grid container has a definite or maximal size in the relevant axis, 
+             then the number of repetitions is the largest possible positive integer 
+             that does not cause the grid to overflow its grid container. 
+             Treating each track as its maximal track sizing function, if that is definite. 
+             Otherwise, as its minimum track sizing function, and taking grid-gap into account. 
+             If any number of repetitions would overflow, then the repetition is 1. 
+             Otherwise, if the grid container has a definite minimal size in the relevant axis, 
+             the number of repetitions is the smallest possible positive integer that fulfills 
+             that minimum requirement. Otherwise, the specified track list repeats only once.
+         </td>
+      </tr>
+   </tbody>
+</table>
+```
+
+![](https://github.com/garevna/wiki/blob/master/images/vertical-align-2.png?raw=true)
 
 ________________________________________________________________________________
 
