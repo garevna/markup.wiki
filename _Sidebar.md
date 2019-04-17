@@ -38,6 +38,8 @@ ___________________________________________________________
 #### Занятие 3
 
 * [Блочная модель](CSS-block-model)
+    
+    * [white-space](https://developer.mozilla.org/ru/docs/Web/CSS/white-space)
     * [:coffee: **`float`**](https://plnkr.co/edit/mQrxdY37B8QkADl6mTSn?p=preview)
     * [:coffee: **`overflow`**](https://jsbin.com/nufiyakumi/edit?html,output)
     * [:coffee: **`resize`**](CSS-resize)
