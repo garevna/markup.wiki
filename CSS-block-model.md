@@ -257,11 +257,11 @@ ______________________________________________________
 
 ###### vertical-align
 
-![warn-25] Применяется только к строчным элементам, ячейкам таблиц, изображениям и полям форм
+![warn-25] Применяется только к строчным элементам, ячейкам таблиц и изображениям 
 
 ![warn-25] Не выравнивает содержимое блочного элемента
 
-#### ![cap-25] 1
+#### ![cap-25] Изображения в тексте 1
 
 ```css
 * { box-sizing: border-box; }
@@ -298,18 +298,22 @@ p {
 </body>
 ```
 
-| ![](https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true) |
+| <img src="https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true" width="400"/> |
 |:-:|
 
 ________________________________________________
 
 
-#### ![cap-25] 2
+#### ![cap-25] Изображения в тексте 2
 
-| ![](https://github.com/garevna/wiki/blob/master/images/vertical-align-1.png?raw=true) |
+Можно использовать числовые значения, как с абсолютными, так и с относительными единицами измерения
+
+Отрицательные значения будут приводить к сдвигу изображения вверх, положительные - вниз
+
+| <img src="https://github.com/garevna/wiki/blob/master/images/vertical-align-1.png?raw=true" width="500"/> |
 |:-:|
 
-#### ![cap-25] 3
+#### ![cap-25] Таблицы
 
 ```html
 <table>
