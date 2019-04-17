@@ -53,6 +53,7 @@ ___________________________________________________________
 #### Занятие 4
 
 * [Элементы форм](form-elements)
+    * [![cap-20] -webkit-autofill](https://codepen.io/team/css-tricks/pen/oxyJxR?editors=1100)
 * [Медиа-файлы](media-files)
 * [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
 * [Атрибут **`transition`**](CSS-transition)
