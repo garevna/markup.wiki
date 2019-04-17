@@ -264,45 +264,41 @@ ______________________________________________________
 ![warn-25] Не выравнивает содержимое блочного элемента
 
 ```css
-body { margin: 0; }
-div {
-    width: 50vw;
-    height: 50vh;
-    margin: 5vh 25vw;
-    text-align: center;
-    background-color: #ffaa0090;
-    padding: 20px;
+* { box-sizing: border-box; }
+
+img {
+  margin-right: 0.5em;
 }
-div * {
-    vertical-align: top;
-    font-size: 1.2em;
-}
-figure {
-    width: 30rem;
-    height: 30rem;
-    margin: -10rem 10rem;
-    background-color: #ff00ff90;
-    text-align: right;
-    padding: 20px;
-}
-figure * {
-    vertical-align: bottom;
-    font-size: 1.2em;
+
+p {
+  height: 3em;
+  padding: 0 .5em;
+  font-family: Arial;
+  text-decoration: underline overline;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
 }
 ```
 
 ```html
-<div>
-    <img src="https://secure.gravatar.com/avatar/ac0d6274a6cea04669e66a20ec0ea204?s=80&amp;d=retro&amp;r=pg">
-    <span>A non-negative percentage relative to the inline size of the grid container in column grid tracks, and the block size of the grid container in row grid tracks<br>If the size of the grid container depends on the size of its tracks, then the must be treated as auto<br>The user-agent may adjust the intrinsic size contributions of the track to the size of the grid container and increase the final size of the track by the minimum amount that would result in honoring the percentage</span>
-</div>
-<figure>
-       <img src="https://secure.gravatar.com/avatar/ac0d6274a6cea04669e66a20ec0ea204?s=80&amp;d=retro&amp;r=pg">
-       <span>A non-negative percentage relative to the inline size of the grid container in column grid tracks, and the block size of the grid container in row grid tracks<br>If the size of the grid container depends on the size of its tracks, then the must be treated as auto<br>The user-agent may adjust the intrinsic size contributions of the track to the size of the grid container and increase the final size of the track by the minimum amount that would result in honoring the percentage</span>
-</figure>
+<body>
+  <p>
+    top:<img style="vertical-align:top" 
+         src="https://garevna.github.io/a-level-js-lessons/ico/coffee-25.png"> 
+    middle:<img style="vertical-align:middle" 
+         src="https://garevna.github.io/a-level-js-lessons/ico/coffee-25.png"> 
+    bottom:<img style="vertical-align:bottom" 
+         src="https://garevna.github.io/a-level-js-lessons/ico/coffee-25.png"> 
+    super:<img style="vertical-align:super" 
+         src="https://garevna.github.io/a-level-js-lessons/ico/coffee-25.png"> 
+    sub:<img style="vertical-align:sub" 
+         src="https://garevna.github.io/a-level-js-lessons/ico/coffee-25.png"> 
+</p>
+</body>
 ```
 
-![](http://icecream.me/uploads/470ec8caaf29a6ec5ceedce84aa60ac9.png)
+![](http://icecream.me/uploads/6217c490cfe2c05d6a6edfebbeaf6022.png)
 
 ________________________________________________________________________________
 
