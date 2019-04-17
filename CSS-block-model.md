@@ -298,7 +298,7 @@ p {
 </body>
 ```
 
-![](http://icecream.me/uploads/6217c490cfe2c05d6a6edfebbeaf6022.png)
+![](https://github.com/garevna/wiki/blob/master/images/vertical-align.png?raw=true)
 
 ________________________________________________________________________________
 
