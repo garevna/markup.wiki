@@ -1,11 +1,7 @@
 [demo]: https://garevna.github.io/wiki/images/google-slides-ico-20.png
-
 [ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-
 [hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
-
 [cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-
 [link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 
 * [![demo][demo] Всемирная паутина](https://docs.google.com/presentation/d/e/2PACX-1vSXwa8ghr_5NE2EQetTBQaVAxrv43s89jNOuXG9E2Pr5i7urEXA_OV64Z4qXidyr9RzbdMprBfkBgs_/pub?start=true&loop=true&delayms=30000)
@@ -40,9 +36,10 @@ ___________________________________________________________
 #### Занятие 3
 
 * [Блочная модель](CSS-block-model)
+    * [Вертикальное выравнивание](vertical-align)
+    * [Поток](float)
     * [word-break](word-break)
     * [white-space](https://developer.mozilla.org/ru/docs/Web/CSS/white-space)
-    * [:coffee: **`float`**](https://plnkr.co/edit/mQrxdY37B8QkADl6mTSn?p=preview)
     * [:coffee: **`overflow`**](https://jsbin.com/nufiyakumi/edit?html,output)
     * [:coffee: **`resize`**](CSS-resize)
 * [Позиционирование](position)
