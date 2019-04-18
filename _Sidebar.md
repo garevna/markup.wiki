@@ -38,6 +38,7 @@ ___________________________________________________________
 * [Блочная модель](CSS-block-model)
     * [Вертикальное выравнивание](vertical-align)
     * [Поток](float)
+    * [Позиционирование](position)
     * [word-break](word-break)
     * [white-space](https://developer.mozilla.org/ru/docs/Web/CSS/white-space)
     * [:coffee: **`overflow`**](https://jsbin.com/nufiyakumi/edit?html,output)
