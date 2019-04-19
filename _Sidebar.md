@@ -42,7 +42,6 @@ ___________________________________________________________
     * [Фон элемента](background)
     * [word-break](word-break)
     * [white-space](https://developer.mozilla.org/ru/docs/Web/CSS/white-space)
-    * [:coffee: **`overflow`**](https://jsbin.com/nufiyakumi/edit?html,output)
     * [:coffee: **`resize`**](CSS-resize)
     * [:coffee: **`z-index`**](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
