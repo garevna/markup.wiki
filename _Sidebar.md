@@ -24,6 +24,7 @@ ___________________________________________________________
 
 * [Каскадные таблицы стилей](CSS-selectors)
 * [Текст](CSS-text)
+    * [Атрибут white-space](white-space)
     * [Visual Type Scale](https://type-scale.com/)
 * [:root & vars](root-and-css-variables)
 * [:briefcase: Homework](hw-02)
