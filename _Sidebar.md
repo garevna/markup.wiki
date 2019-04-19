@@ -26,6 +26,7 @@ ___________________________________________________________
 * [Текст](CSS-text)
     * [Атрибут `white-space`](white-space)
     * [Атрибут `overflow`](overflow)
+    * [Атрибут `text-overflow`](text-overflow)
     * [Visual Type Scale](https://type-scale.com/)
 * [:root & vars](root-and-css-variables)
 * [:briefcase: Homework](hw-02)
