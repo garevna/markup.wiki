@@ -1,6 +1,7 @@
 [cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
 [ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 
 
 # ![ico25] Текст
@@ -97,7 +98,7 @@ _____________________________
 
 Сравним вывод текста в элементе **`pre`** с выводом такого же текста, но с помощью обычного элемента **`p`**
 
-<sub>![warn-20]Для чистоты эксперимента в контейнер `head` нужно вставить meta-тег, управляющий отображением страницы на различных девайсах:</sub>
+<sub>![warn-25]Для чистоты эксперимента в контейнер `head` нужно вставить meta-тег, управляющий отображением страницы на различных девайсах:</sub>
 
 ```html
 <meta name="viewport" 
@@ -196,7 +197,7 @@ _________________________
 
 ###### white-space
 
-| <sup>Возможные значения</sup> | <sup></sup> |
+| <sup>Возможные&nbsp;значения</sup> | <sup></sup> |
 |-|-|
 | **`normal`** | <sup>Значение по умолчанию<br>Повторяющиеся пробелы и разрывы строк игнорируются, текст переносится по обычным правилам</sup> |
 | **`nowrap`** | <sup>Повторяющиеся пробелы и разрывы строк игнорируются, причем разрывы строк подавляются даже тогда, когда текст выходит за границы контейнера</sup> |
