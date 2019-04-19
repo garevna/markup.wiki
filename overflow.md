@@ -47,3 +47,7 @@ p {
 
 | <img src="https://github.com/garevna/wiki/blob/master/media/text-8.gif?raw=true" width="300"/> |
 |-|
+
+__________________________________________
+
+[![cap-25] **Пример в песочницу**](https://jsbin.com/nufiyakumi/edit?html,output)
