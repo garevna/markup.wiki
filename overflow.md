@@ -50,4 +50,4 @@ p {
 
 __________________________________________
 
-[![cap-25] **Пример в песочницу**](https://jsbin.com/nufiyakumi/edit?html,output)
+[![cap-25] **Пример в песочнице**](https://jsbin.com/nufiyakumi/edit?html,output)
