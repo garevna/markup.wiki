@@ -54,7 +54,7 @@ ___________________________________________________________
 * [Элементы форм](form-elements)
     * [![cap-20] -webkit-autofill](https://codepen.io/team/css-tricks/pen/oxyJxR?editors=1100)
 * [Медиа-файлы](media-files)
-* [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
+* [Навигация по странице](page-navigation)
 * [Атрибут **`transition`**](CSS-transition)
 * [Атрибут **`tranform`**](CSS-tranform)
     * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
