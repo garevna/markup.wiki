@@ -3,7 +3,7 @@
 
 # ![ico25] Элементы форм
 
-![cap-25]
+#### [![cap-25] Пример](https://codepen.io/garevna-the-bashful/pen/ROJrZe?editors=1100)
 
 ```html
 <!DOCTYPE html>
