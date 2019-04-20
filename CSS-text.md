@@ -131,7 +131,8 @@ _____________________________________________________________________
 ```html
 <html>
   <head>
-    <link href="https://fonts.googleapis.com/css?family=Cute+Font|Montserrat|Roboto" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cute+Font|Montserrat|Roboto" 
+          rel="stylesheet">
     <style>
         body {
             font-family: Roboto;
