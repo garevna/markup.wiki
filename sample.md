@@ -1,19 +1,26 @@
-Шаблон «скелета» HTML-страницы
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+
+
+## ![ico20] Шаблон «скелета» HTML-страницы
+
 Приведем исходный HTML-код с некоторыми дополнительными вставками для дальнейшей визуализации с помощью CSS и JS:
 
 ```html 
 <!DOCTYPE HTML>
 <html lang="ru">
   <head>
-        <meta charset="UTF-8">
-         <title>Название страницы</title>
-         <meta name="description" content="Описание страницы" />
-        <link rel="stylesheet" type="text/css" href="путь к файлу css" />
-        <link rel="icon" href="путь к файлу, где хранится фавикон-img">
-        <script type="text/javascript" src="путь к файлу js"></script>
+     <meta charset="UTF-8">
+     <title>Название страницы</title>
+     <meta name="description" content="Описание страницы" />
+     <link rel="stylesheet" type="text/css" href="путь к файлу css" />
+     <link rel="icon" href="путь к файлу, где хранится фавикон-img">
+     <script type="text/javascript" src="путь к файлу js"></script>
    </head>
 
-  <body>
+   <body>
  
        <!-- Шапка страницы ->
        <header class="header"> 
