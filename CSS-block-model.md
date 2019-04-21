@@ -84,7 +84,9 @@ ______________________________________
 
 Если же нужно создать модуль, в котором будет свой собственный масштаб, то мы устанавливаем размер шрифта для контейнера ( родительского элемента ), а все остальные размеры задаем с помощью **em**
 
-#### ![cap-25] em
+____________________________
+
+#### ![cap-25] 1
 
 ```css
 main {
@@ -115,6 +117,77 @@ section * {
     text-align: justify;
 }
 ```
+
+```html
+<body>
+    <main>
+        <h1>Пример</h1>
+        <section>
+            <p>
+               Изменяем только один размер - размер шрифта элемента section
+            </p>
+            <p>
+               При этом размеры отступов и высота строки автоматически пересчитываются, 
+               поскольку заданы в em
+            </p>
+            <p>
+               Если же мы меняем размер шрифта корневого элемента ( html ), 
+               то автоматически будут пересчитаны размеры шрифтов и 
+               отступы для заголовков h1, h2, h3</p>
+        </section>
+        <h2>Font Awesome</h2>
+        <section>
+            <p>
+               After you get up and running, you can place Font Awesome icons 
+               just about anywhere with the &lt;i&gt; tag. 
+               Some examples appreciatively re-used from the Bootstrap documentation
+            </p>
+            <p>
+               You can place Font Awesome icons just about anywhere 
+               using the CSS Prefix fa and the icon's name. 
+               Font Awesome is designed to be used with inline elements 
+               (we like the &lt;i&gt; tag for brevity, 
+               but using a is more semantically correct)
+            </p>
+            <p>
+               Use fa-fw to set icons at a fixed width. 
+               Great to use when different icon widths throw off alignment. 
+               Especially useful in things like nav lists and list groups
+            </p>
+        </section>
+        <h3>@font-face</h3>
+        <section>
+            <p>
+               CSS @-правило @font-face позволяет указать шрифты 
+                   для отображения текста на веб-страницах, 
+                   которые могут быть загружены либо с удаленного сервера, 
+                   либо с компьютера пользователя. 
+                   Если в правиле была объявлена функция local() 
+                   с названием шрифта, то будет производиться поиск 
+                   на компьютере пользователя, и в случае обнаружения 
+                   будет использован этот шрифт. 
+                   Иначе будет скачан и использован шрифт, указанный в функции url()
+            </p>
+            <p>
+               @font-face позволяет разрабатывать контент не ограничиваясь набором 
+               "безопасных" шрифтов (шрифтов, которые настолько распространены, 
+               что считаются доступными по умолчанию). 
+               Возможность определить локально установленный шрифт 
+               позволяет более гибко настраивать шрифты 
+               не полагаясь на соединение с интернетом
+            </p>
+            <p>
+               Распространенным случаем является одновременное использование url() и local(), 
+               чтобы использовать локальный шрифт, если он доступен, 
+               или иначе скачать копию шрифта
+            </p>
+        </section>
+    </main>
+</body>
+```
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/text-12.gif?raw=true" width="700"/> |
+|-|
 
 ___________________________________
 
