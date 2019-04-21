@@ -138,48 +138,25 @@ section * {
         <h2>Font Awesome</h2>
         <section>
             <p>
-               After you get up and running, you can place Font Awesome icons 
-               just about anywhere with the &lt;i&gt; tag. 
-               Some examples appreciatively re-used from the Bootstrap documentation
+               Вставьте сюда любой текст...
             </p>
             <p>
-               You can place Font Awesome icons just about anywhere 
-               using the CSS Prefix fa and the icon's name. 
-               Font Awesome is designed to be used with inline elements 
-               (we like the &lt;i&gt; tag for brevity, 
-               but using a is more semantically correct)
+               Вставьте сюда любой текст...
             </p>
             <p>
-               Use fa-fw to set icons at a fixed width. 
-               Great to use when different icon widths throw off alignment. 
-               Especially useful in things like nav lists and list groups
+               Вставьте сюда любой текст...
             </p>
         </section>
         <h3>@font-face</h3>
         <section>
             <p>
-               CSS @-правило @font-face позволяет указать шрифты 
-                   для отображения текста на веб-страницах, 
-                   которые могут быть загружены либо с удаленного сервера, 
-                   либо с компьютера пользователя. 
-                   Если в правиле была объявлена функция local() 
-                   с названием шрифта, то будет производиться поиск 
-                   на компьютере пользователя, и в случае обнаружения 
-                   будет использован этот шрифт. 
-                   Иначе будет скачан и использован шрифт, указанный в функции url()
+               Вставьте сюда любой текст...
             </p>
             <p>
-               @font-face позволяет разрабатывать контент не ограничиваясь набором 
-               "безопасных" шрифтов (шрифтов, которые настолько распространены, 
-               что считаются доступными по умолчанию). 
-               Возможность определить локально установленный шрифт 
-               позволяет более гибко настраивать шрифты 
-               не полагаясь на соединение с интернетом
+               Вставьте сюда любой текст...
             </p>
             <p>
-               Распространенным случаем является одновременное использование url() и local(), 
-               чтобы использовать локальный шрифт, если он доступен, 
-               или иначе скачать копию шрифта
+               Вставьте сюда любой текст...
             </p>
         </section>
     </main>
