@@ -88,6 +88,8 @@ ____________________________
 
 #### ![cap-25] 1
 
+###### CSS
+
 ```css
 main {
     padding: 2rem;
@@ -117,6 +119,8 @@ section * {
     text-align: justify;
 }
 ```
+
+###### html
 
 ```html
 <body>
