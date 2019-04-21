@@ -281,11 +281,35 @@ padding: 1.5em 3rem;
 | <img src="https://github.com/garevna/wiki/blob/master/media/text-14.gif?raw=true" width="700"/> |
 |-|
 
-
-
 _____________________________________________________________________________________
 
-Граница, или рамка элемента, задаётся с помощью свойства **_border_**
+### ![ico25] border
+
+Граница, или рамка элемента, задаётся с помощью атрибута **_border_**
+
+Стиль **_border_** задается с помощью атрибутов:
+
+* **border-style**
+* **border-width**
+* **border-color**
+
+или одной строкой:
+
+```
+border: [style] [width] [color];
+```
+
+###### [![cap-25] border](https://codepen.io/garevna-the-bashful/pen/KYeRJz?editors=0100)
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/border-1.gif?raw=true" width="800"/> |
+|-|
+
+Кроме того, можно задавать скругление уголков блока с помощью атрибута **border-radius**
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/border-2.gif?raw=true" width="800"/> |
+|-|
+
+________________________
 
 ![](https://github.com/garevna/wiki/blob/master/images/padding.jpg?raw=true)
 
