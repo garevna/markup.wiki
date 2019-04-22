@@ -386,16 +386,16 @@ ________________________________________________________________________________
 
 ```html
 <form action="#" class="form-component">
-	<div class="form-col" before="Enter your name: ">
-		<input type="text" placeholder="Name">
-	</div>
-	<div class="form-col" before="Enter your email here: ">
-		<input type="email" placeholder="Email">
-	</div>
-	<div class="form-col" before="Do you remember your password? ">
-		<input type="password" placeholder="Password">
-	</div>
-	<button type="submit">Submit</button>
+   <div class="form-col" before="Enter your name: ">
+       <input type="text" placeholder="Name">
+   </div>
+   <div class="form-col" before="Enter your email here: ">
+       <input type="email" placeholder="Email">
+   </div>
+   <div class="form-col" before="Do you remember your password? ">
+       <input type="password" placeholder="Password">
+   </div>
+   <button type="submit">Submit</button>
 </form>
 ```
 
