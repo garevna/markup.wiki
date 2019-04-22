@@ -385,13 +385,73 @@ ________________________________________________________________________________
 ###### html
 
 ```html
-
+<form action="#" class="form-component">
+	<div class="form-col" before="Enter your name: ">
+		<input type="text" placeholder="Name">
+	</div>
+	<div class="form-col" before="Enter your email here: ">
+		<input type="email" placeholder="Email">
+	</div>
+	<div class="form-col" before="Do you remember your password? ">
+		<input type="password" placeholder="Password">
+	</div>
+	<button type="submit">Submit</button>
+</form>
 ```
 
 ###### CSS
 
 ```css
+.form-component {
+    margin: 10vh 10vw;
+    height: max-content;
+    border: inset 1px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Arial;
+    padding: 10%;
+    background: #eef;
+}
+.form-component .form-col {
+    width: 80%;
+    margin: 2rem 10%;
+}
 
+.form-component .form-col input {
+	  display: inline-block;
+	  vertical-align: middle;
+	  border: 1px inset;
+    padding: 1rem 2rem;
+    margin-top: 1rem;
+}
+
+.form-component .form-col:before {
+    content: attr(before);
+    color: #333;
+}
+.form-component button {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+}
+
+@media screen and (max-width:480px) {
+    .form-component {
+        margin: 10vh 0; 
+        padding: 0;
+    }
+    .form-component .form-col {
+        padding: 0;
+    }
+    .form-component .form-col input {
+        max-width: 50vh;
+        padding: 0.8rem 0.5rem;
+    }
+    .form-component button {
+        padding: 0.5rem 0.5rem;
+        font-size: 1.0rem;
+        margin-bottom: 2rem;
+    }
+}
 ```
 
 ________________________________________________________________
