@@ -59,17 +59,134 @@ ____________________________________________________________________________
 
 #### ![cap-25] 1
 
-```css
-.person {}
-.person__hand {}
-.person--female {}
-.person--female__hand {}
-.person__hand--left {}
+Компонент, отображающий указанное изображение на половину высоты окна просмотра
+
+Ниже выводит текст, который передается через атрибут **message**
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-3.gif?raw=true" width="500"> |
+|-|
+
+###### html
+
+```html
+<section class="component" message="Welcome">
+  <figure class="component__figure component__figure--1">
+  </figure>
+</section>
 ```
 
+###### css
+
+```css
+body, html {
+    margin: 0;
+}
+
+.component {
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.component:after {
+    content: attr(message);
+    font-family: Arial;
+    font-size: 7vmin;
+    font-weight: bold;
+    color: #550;
+
+}
+
+.component__figure {
+    height: 50%; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0;
+    margin: 0 0 1rem 0;
+}
+
+.component__figure--1 {
+    background-image: url("https://images.pexels.com/photos/1089168/pexels-photo-1089168.jpeg");
+}
+.component__figure--2 {
+    background-image: url("https://images.pexels.com/photos/371589/pexels-photo-371589.jpeg");
+}
+```
 _____________________________________________________________________________
 
 #### ![cap-25] 2
+
+Изменим предыдущий пример с использованием модификаторов:
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-4.gif?raw=true" width="400"/> |
+|-|
+
+###### CSS
+
+```css
+body, html {
+    margin: 0;
+}
+
+.component {
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    --text-color: attr(color);
+}
+
+.component:after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    content: attr(mess);
+    font-family: Arial;
+    font-size: 10vmin;
+    font-weight: bold;
+    variant: attr(variant);
+}
+
+.component--1:after {
+    content: "Welcome";
+    color: #550;
+}
+.component--2:after {
+    content: "Nature";
+    color: #fff;
+    text-shadow: 2px 2px 3px #00000090;
+}
+.component figure {
+    height: 100%; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0;
+    margin: 0 0 1rem 0;
+}
+
+.component--1 figure {
+    background-image: url("https://images.pexels.com/photos/1089168/pexels-photo-1089168.jpeg");
+}
+.component--2 figure {
+    background-image: url("https://images.pexels.com/photos/371589/pexels-photo-371589.jpeg");
+}
+```
+
+###### html
+
+```html
+<section class="component component--1">
+  <figure></figure>
+</section>
+```
+
+<sup>Мы можем выбрать модификацию компонента, что позволяет не только изменить фоновую картинку, но и текст, и цвет текста</sup>
+
+_____________________________________________________________________________
+
+#### ![cap-25] 3
 
 
 | <img src="https://github.com/garevna/wiki/blob/master/media/components-1.gif?raw=true" width="400"/> |
@@ -180,7 +297,7 @@ html {
 
 ______________________________________________________________________
 
-#### ![cap-25] 3
+#### ![cap-25] 4
 
 | <img src="https://github.com/garevna/wiki/blob/master/media/components-2.gif?raw=true" width="500"/> |
 |-|
@@ -245,64 +362,9 @@ ______________________________________________________________________
 
 ___________________________________________________________________________________
 
-#### ![cap-25] 4
-
-| <img src="https://github.com/garevna/wiki/blob/master/media/components-3.gif?raw=true" width="500"> |
-|-|
+#### ![cap-25] 5
 
 ###### html
-
-```html
-<section class="component" mess="Welcome">
-  <figure class="component__figure component__figure--1">
-  </figure>
-</section>
-```
-
-###### css
-
-```css
-body, html {
-    margin: 0;
-}
-
-.component {
-    height: 100vh;
-    margin: 0;
-    text-align: center;
-}
-
-.component:after {
-    content: attr(mess);
-    font-family: Arial;
-    font-size: 7vmin;
-    font-weight: bold;
-    color: #550;
-
-}
-
-.component__figure {
-    height: 50%; 
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    padding: 0;
-    margin: 0 0 1rem 0;
-}
-
-.component__figure--1 {
-    background-image: url("https://images.pexels.com/photos/1089168/pexels-photo-1089168.jpeg");
-}
-.component__figure--2 {
-    background-image: url("https://images.pexels.com/photos/371589/pexels-photo-371589.jpeg");
-}
-```
-
-__________________________________________________________________________________________________
-
-###### :four: Forms
-
-**html**
 
 ```html
 <form action="#" class="form-wrap">
@@ -319,7 +381,7 @@ ________________________________________________________________________________
 </form>
 ```
 
-**css**
+###### CSS
 
 ```css
 .form-wrap .form-col {
