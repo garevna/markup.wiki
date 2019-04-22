@@ -388,17 +388,20 @@ ________________________________________________________________________________
 ###### html
 
 ```html
-<form action="#" class="form-component">
-   <div class="form-col" before="Enter your name: ">
-       <input type="text" placeholder="Name">
-   </div>
-   <div class="form-col" before="Enter your email here: ">
-       <input type="email" placeholder="Email">
-   </div>
-   <div class="form-col" before="Do you remember your password? ">
-       <input type="password" placeholder="Password">
-   </div>
-   <button type="submit">Submit</button>
+<form action="#" 
+      class="form-component 
+             form-component--email 
+             form-component--password">
+    <div class="form-col form-col-name" before="Enter your name: ">
+        <input type="text" placeholder="Name">
+    </div>
+    <div class="form-col form-col-email" before="Enter your email here: ">
+        <input type="email" placeholder="Email">
+    </div>
+    <div class="form-col form-col-password" before="Do you remember your password? ">
+        <input type="password" placeholder="Password">
+    </div>
+    <button type="submit">Submit</button>
 </form>
 ```
 
@@ -415,15 +418,23 @@ ________________________________________________________________________________
     padding: 10%;
     background: #eef;
 }
+
 .form-component .form-col {
     width: 80%;
     margin: 2rem 10%;
+    display: none;
+}
+
+.form-component--name .form-col-name,
+.form-component--email .form-col-email,
+.form-component--password .form-col-password {
+    display: block;
 }
 
 .form-component .form-col input {
-    display: inline-block;
-    vertical-align: middle;
-    border: 1px inset;
+	  display: inline-block;
+	  vertical-align: middle;
+	  border: 1px inset;
     padding: 1rem 2rem;
     margin-top: 1rem;
 }
