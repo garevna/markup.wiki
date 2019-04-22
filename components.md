@@ -1,20 +1,81 @@
-# Вёрстка (HTML/CSS)
-## компонентная вёрстка
+[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
+[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
+[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 
-**Компонентная верстка** - создание малых и независимых компонентов, которые
-могут быть применены в разных местах. Многократно используемый
-компонент CSS может размещаться в различных частях дерева DOM и не требует
-использования только определенных типов элементов.
+# ![ico25] Вёрстка (HTML/CSS)
 
-Компоненты должны иметь все необходимое для определенной части пользовательского
-интерфейса и фокусироваться на одном элементе. Каждый компонент должен быть
-изолирован, то есть он должен быть независим от других компонентов.
+## ![ico20] Компонентная вёрстка
 
-Примеры компонентов html/css:
+**Компонентная верстка** - создание малых и независимых компонентов, которые могут быть применены в разных местах
 
-###### :one: Navbar with dropdown
+Многократно используемый CSS-компонент может размещаться в различных частях дерева DOM и не требует использования только определенных типов элементов
 
-**html**
+Компоненты должны иметь все необходимое для определенной части пользовательского интерфейса и фокусироваться на одном элементе
+
+Каждый компонент должен быть изолирован, то есть он должен быть независим от других компонентов
+
+__________________________________________________________________________________________________
+
+Технология **BEM** ( _block_, _element_, _modifier_ ), разработанная ребятами из Яндекса, представляет собой способ информативного именования CSS-классов, чтобы сделать их более понятными для других разработчиков
+
+Смысл **BEM** заключается в том, чтобы рассказать другим разработчикам больше о том, что делает фрагмент разметки только от своего имени
+
+Прочитав некоторый HTML-код с некоторыми классами, можно понять, как связаны элементы
+
+* что-то может быть просто компонентом
+* что-то может быть дочерним элементом этого компонента
+* а что-то может быть вариацией или модификатором этого компонента
+
+Схема именования CSS-классов:
+
+```css
+.block { ... }
+.block__element { ... }
+.block--modifier { ... }
+```
+
+где
+
+* .block представляет класс компонента
+* .block__element представляет класс потомка элемента класса .block
+* .block--modifier представляет другую версию класса .block
+
+<sup>Здесь использованы двойные, а не одиночные дефисы и подчеркивания</sup><br>
+<sup>Причина этого в том, что в имени самого блока может быть использован дефис или подчеркивание</sup>
+
+```css
+/* Блок */
+.site-search { ... } 
+
+/* Элемент */
+.site-search__field { ... } 
+
+/* Модификатор */
+.site-search--full { ... } 
+```
+
+____________________________________________________________________________
+
+#### ![cap-25] 1
+
+```css
+.person {}
+.person__hand {}
+.person--female {}
+.person--female__hand {}
+.person__hand--left {}
+```
+
+_____________________________________________________________________________
+
+#### ![cap-25] 2
+
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-1.gif?raw=true" width="400"/> |
+|-|
+
+###### html
 
 ```html
 <nav id="nav">
@@ -35,150 +96,209 @@
 </nav>
 ```
 
-**css:**
+###### css
 
 ```css
+:root {
+    --hover-back: #457;
+    --menu-back: #bbc;
+}
+html {
+    font-family: Arial;
+    font-size: 16px;
+}
 .main-nav {
-	font-size: 0;
-	line-height: 0;
-	border-right: 2px solid #fff;
+    font-size: 0;
+    line-height: 0;
+    background: var(--menu-back);
+    padding-left:0;
 }
 
-.main-nav>li {
-	position: relative;
-	display: inline-block;
-	vertical-align: top;
-	font-size: 16px;
-	line-height: 1;
-	border-left: 2px solid #fff;
+.main-nav > li {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 1rem;
+    line-height: 1rem;
+    border-left: 2px solid #fff;
 }
 
-.main-nav>li:hover .dropdown {
-	opacity: 1;
-	visibility: visible;
+.main-nav > li:hover .dropdown {
+    opacity: 1;
+    visibility: visible;
 }
 
-
-.main-nav>li:hover >a {
-	color: #fff;
-	background: #14141f;
+.main-nav > li:hover > a {
+    color: #fff;
+    background: var(--hover-back);
 }
 
-.main-nav>li>a {
-	display: block;
-	color: #fff;
-	padding: 20px 30px;
-	transition: background .5s ease;
+.main-nav > li > a {
+    display: block;
+    color: var(--hover-back);
+    padding: 20px 30px;
+    transition: background .5s ease;
+    text-decoration: none;
 }
 
 .main-nav a:hover {
-	color: #fff;
-	background: #14141f;
+    color: #fff;
+    background: var(--hover-back);
 }
 
 .dropdown {
-	position: absolute;
-	z-index: 10;
-	left: 0;
-	top: 100%;
-	width: 100%;
-	background: #f2f2f2;
-	border: 2px solid #fff;
-	opacity: 0;
-	visibility: hidden;
-	transition: opacity .5s ease;
+    position: absolute;
+    z-index: 10;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    background: #dde;
+    border: 2px solid #fff;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease;
+    padding-left: 0;
 }
 
-.dropdown>li {
-	border-bottom: 1px solid #fff;
+.dropdown > li {
+    border-bottom: 1px solid #fff;
+    list-style-type: none; 
+    list-style-position: outside;
 }
 
-.dropdown>li:last-child {
-	border-bottom: 0;
+.dropdown > li:last-child {
+    border-bottom: 0;
 }
 
-.dropdown>li>a {
-	display: block;
-	padding: 10px 15px;
+.dropdown > li > a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    color: #555;
 }
 ```
 
-###### :two: Fade gallery:
+______________________________________________________________________
 
-**html**
+#### ![cap-25] 3
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-2.gif?raw=true" width="500"/> |
+|-|
+
+###### html
 
 ```html
-<div class="gallery">
-	<div class="slideset">
-		<div class="slide active">
-			<img src="images/img-slide01.jpg" alt="slide">
-		</div>
-		<div class="slide">
-			<img src="images/img-slide01.jpg" alt="slide">
-		</div>
-		<div class="slide">
-			<img src="images/img-slide01.jpg" alt="slide">
-		</div>
-		<div class="slide">
-			<img src="images/img-slide01.jpg" alt="slide">
-		</div>
-	</div>
-</div>
+<figure class="overshadow">
+  <img src="https://images.pexels.com/photos/450038/pexels-photo-450038.jpeg"
+       alt="Welcome"
+       class="overshadow__image">
+  <div class="overshadow__shadow">
+    <div class="overshadow__text">Welcome</div>
+  </div>
+</figure>
 ```
 
-**css:**
+###### css
 
 ```css
-.gallery {
-	position: relative;
+.overshadow {
+    position: relative;
+    width: 50%;
+    margin: 0 25%;
+    box-sizing: border-box;
 }
 
-.gallery .slide {
-	position: absolute;
-	z-index: -1;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-	opacity: 0;
-	transition: opacity 0.5s ease;
+.overshadow__image {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.gallery .slide.active {
-	position: relative;
-	z-index: 2;
-	opacity: 1;
+.overshadow__shadow {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    opacity: 0;
+    transition: .5s ease;
+    background-color: #003030b0;
+    transform: rotate(30deg) scale(0.5);
+}
+
+.overshadow:hover .overshadow__shadow {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.overshadow__text {
+    font-family: Arial;
+    color: white;
+    font-size: 5vmin;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
 }
 ```
 
- 
+___________________________________________________________________________________
 
-###### :three: Open/close
+#### ![cap-25] 4
 
-**html**
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-3.gif?raw=true" width="500"> |
+|-|
+
+###### html
 
 ```html
-<div class="collapse-wrap active">
-    <div class="collapse-head">
-	<button type="button" class="opener">Open info</button>
-    </div>
-    <div class="collapse-body">
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
-    </div>
-</div>
+<section class="component" mess="Welcome">
+  <figure class="component__figure component__figure--1">
+  </figure>
+</section>
 ```
 
-**css**
+###### css
 
 ```css
-.collapse-wrap .collapse-body {
-	display: none;
+body, html {
+    margin: 0;
 }
 
-.collapse-wrap.active .collapse-body {
-	display: block;
+.component {
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.component:after {
+    content: attr(mess);
+    font-family: Arial;
+    font-size: 7vmin;
+    font-weight: bold;
+    color: #550;
+
+}
+
+.component__figure {
+    height: 50%; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0;
+    margin: 0 0 1rem 0;
+}
+
+.component__figure--1 {
+    background-image: url("https://images.pexels.com/photos/1089168/pexels-photo-1089168.jpeg");
+}
+.component__figure--2 {
+    background-image: url("https://images.pexels.com/photos/371589/pexels-photo-371589.jpeg");
 }
 ```
+
+__________________________________________________________________________________________________
 
 ###### :four: Forms
 
