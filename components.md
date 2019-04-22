@@ -385,6 +385,19 @@ ________________________________________________________________________________
 | <img src="https://github.com/garevna/wiki/blob/master/media/components-5.gif?raw=true" width="700"> |
 |-|
 
+Обратите внимание, что модификаторы **_`form-component--email`_**, **_`form-component--password`_** и **_`form-component--name`_** позволяют управлять содержимым формы
+
+Для того, чтобы в форме отображались определенные поля, необходимо включить соответствующие модификаторы:
+
+* **_`form-component--name`_*** чтобы в форме отображалось поле **`name`**
+* **_`form-component--email`_** чтобы в форме отображалось поле **`email`**
+* **_`form-component--password`_** чтобы в форме отображалось поле **`password`**
+
+Добавляя или удаляя модификаторы, можно настраивать форму:
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-5-1.gif?raw=true" width="500"> |
+|-|
+
 ###### html
 
 ```html
