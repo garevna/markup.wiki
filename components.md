@@ -382,6 +382,9 @@ ________________________________________________________________________________
 
 ## ![cap-25] 5
 
+| <img src="https://github.com/garevna/wiki/blob/master/media/components-5.gif?raw=true" width="700"> |
+|-|
+
 ###### html
 
 ```html
@@ -418,9 +421,9 @@ ________________________________________________________________________________
 }
 
 .form-component .form-col input {
-	  display: inline-block;
-	  vertical-align: middle;
-	  border: 1px inset;
+    display: inline-block;
+    vertical-align: middle;
+    border: 1px inset;
     padding: 1rem 2rem;
     margin-top: 1rem;
 }
