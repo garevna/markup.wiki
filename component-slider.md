@@ -1,7 +1,7 @@
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 [cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
 
-# ![ico25] Компонентная вёрстка
+# ![ico25] [Компонентная вёрстка](components)
 
 #### ![cap-30] CSS-компонент "Слайдер"
 
