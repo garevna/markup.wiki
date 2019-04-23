@@ -79,6 +79,7 @@ ___________________________________________________________
 * [Компонентная верстка](components)
     * [![cap-20] form](component-form)
     * [![cap-20] dropdown menu](component-dropdown)
+    * [![cap-20] background image](component-background)
     * [![cap-20] slider](component-slider)
 * [![hw-20] Homework](hw-06)
 
