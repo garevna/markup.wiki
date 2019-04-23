@@ -14,10 +14,10 @@ ____________________________________________________________________
 * [![demo][demo] HTML](https://docs.google.com/presentation/d/e/2PACX-1vQw1uCm6OIlm4W4jyTwst4odmIXxhCAC5XtcZk02YRtlO0-q20CnEJMVF8PdhcS9XzyY8tinUYeXuPX/pub?start=true&loop=true&delayms=30000)
 * [Верстка](Introduction)
     * [Структура документа](web-page-structure)
-    * [:briefcase: Пример](sample)
+    * [![hw-20] Пример](sample)
     * [![demo][demo] demo](https://docs.google.com/presentation/d/e/2PACX-1vSur7pSKAx2SevO16KcpukTSYEspPh29SzfsBK7Bb5OuViCElq3s9QWxzHacr5fbEXuSGj-QDa3t1wk/pub?start=true&loop=true&delayms=60000)
     * [![demo][demo] Мета-теги](https://docs.google.com/presentation/d/e/2PACX-1vR4e8sPRu9E7idA5uJ1Z87uvay-FJL3FfgU442zI84Dx4tNxdI9pNNffjvbgEpO7TLP_rYEWnuyEvFw/pub?start=true&loop=true&delayms=60000)
-* [:briefcase: Homework](hw-01)
+* [![hw-20] Homework](hw-01)
 
 ___________________________________________________________
 
@@ -30,7 +30,7 @@ ___________________________________________________________
     * [Атрибут `text-overflow`](text-overflow)
     * [Visual Type Scale](https://type-scale.com/)
 * [:root & vars](root-and-css-variables)
-* [:briefcase: Homework](hw-02)
+* [![hw-20] Homework](hw-02)
 
 ___________________________________________________________
 
@@ -43,10 +43,10 @@ ___________________________________________________________
     * [Фон элемента](background)
     * [word-break](word-break)
     * [white-space](https://developer.mozilla.org/ru/docs/Web/CSS/white-space)
-    * [:coffee: **`resize`**](CSS-resize)
-    * [:coffee: **`z-index`**](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
+    * [![cap-20] **`resize`**](CSS-resize)
+    * [![cap-20] **`z-index`**](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
-* [:briefcase: Homework](hw-03)
+* [![hw-20] Homework](hw-03)
 
 ___________________________________________________________
 
@@ -58,8 +58,8 @@ ___________________________________________________________
 * [Навигация по странице](page-navigation)
 * [Атрибут **`transition`**](CSS-transition)
 * [Атрибут **`tranform`**](CSS-tranform)
-    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
-* [:briefcase: Homework](hw-04)
+    * [![hw-20] Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
+* [![hw-20] Homework](hw-04)
 
 ___________________________________________________________
 
@@ -68,18 +68,19 @@ ___________________________________________________________
 * [Flexbox](CSS-flex)
     * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
     * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
-* [:briefcase: Homework](hw-05)
+* [![hw-20] Homework](hw-05)
 
 ___________________________________________________________
 
 #### Занятие 6
 
 * [Адаптивная верстка](adaptive)
-* [:coffee: @media ( *aspect-ratio* )](https://plnkr.co/edit/NlOu23j2VKIh2oqimlkj?p=preview)
+* [![cap-20] @media ( *aspect-ratio* )](https://plnkr.co/edit/NlOu23j2VKIh2oqimlkj?p=preview)
 * [Компонентная верстка](components)
     * [![cap-20] form](component-form)
+    * [![cap-20] dropdown menu](component-dropdown)
     * [![cap-20] slider](component-slider)
-* [:briefcase: Homework](hw-06)
+* [![hw-20] Homework](hw-06)
 
 ____________________________________________________________
 
@@ -88,7 +89,7 @@ ____________________________________________________________
 * [Grid Layout](https://developer.mozilla.org/ru/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
 * [Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [jQuery](https://docs.google.com/forms/d/e/1FAIpQLSfgd_u7MwbYGBgLptR7OFKb0x65-_JgA4OblCPWcmfYPNRwqQ/viewform)
-* [:briefcase: Homework](hw-07)
+* [![hw-20] Homework](hw-07)
 
 ____________________________________________________________
 
@@ -99,7 +100,7 @@ ____________________________________________________________
 * [<img width="70px" src="http://icecream.me/uploads/2f3b59bc089f7b32ce107dd793fabe6b.png">](https://www.sassmeister.com/)
 * [SVG](https://www.w3schools.com/CSS/css_grid.asp)
     * [![cap-20] 1](svg-sample-01)
-* [:briefcase: Homework](hw-08)
+* [![hw-20] Homework](hw-08)
 
 ____________________________________________________________
 
@@ -107,7 +108,7 @@ ____________________________________________________________
 
 * [web-colors](https://garevna.github.io/wiki/colors.html)
 * [Color Picker](https://www.w3schools.com/colors/colors_picker.asp)
-* [:coffee: pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
+* [![cap-20] pointer-events](https://jsfiddle.net/garevna/rh5Lg75d/1/)
 * [Вендорные префиксы](vendors)
-* [:coffee: Видео и аудио](media-files)
+* [![cap-20] Видео и аудио](media-files)
 
