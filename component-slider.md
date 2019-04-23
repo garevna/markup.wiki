@@ -1,10 +1,9 @@
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
 [cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
 
-#### ![cap-25] CSS-компонент "Слайдер"
+# ![ico25] Компонентная вёрстка
+
+#### ![cap-30] CSS-компонент "Слайдер"
 
 ![](https://github.com/garevna/wiki/blob/master/media/components-slider.gif?raw=true)
 
