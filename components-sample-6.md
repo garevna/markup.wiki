@@ -6,6 +6,8 @@
 
 #### ![cap-25] CSS-компонент "Слайдер"
 
+![](https://github.com/garevna/wiki/blob/master/media/components-slider.gif?raw=true)
+
 ###### CSS
 
 ```css
