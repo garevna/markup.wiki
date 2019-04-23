@@ -81,6 +81,7 @@ ___________________________________________________________
     * [![cap-20] dropdown menu](component-dropdown)
     * [![cap-20] background image](component-background)
     * [![cap-20] slider](component-slider)
+    * [![cap-20] overshadow image](component-overshadow)
 * [![hw-20] Homework](hw-06)
 
 ____________________________________________________________
