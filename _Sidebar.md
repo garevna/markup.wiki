@@ -5,12 +5,13 @@
 [link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 
 * [![demo][demo] Всемирная паутина](https://docs.google.com/presentation/d/e/2PACX-1vSXwa8ghr_5NE2EQetTBQaVAxrv43s89jNOuXG9E2Pr5i7urEXA_OV64Z4qXidyr9RzbdMprBfkBgs_/pub?start=true&loop=true&delayms=30000)
-* [![demo][demo] HTML](https://docs.google.com/presentation/d/e/2PACX-1vQw1uCm6OIlm4W4jyTwst4odmIXxhCAC5XtcZk02YRtlO0-q20CnEJMVF8PdhcS9XzyY8tinUYeXuPX/pub?start=true&loop=true&delayms=30000)
+
 
 ____________________________________________________________________
 
 #### Занятие 1
 
+* [![demo][demo] HTML](https://docs.google.com/presentation/d/e/2PACX-1vQw1uCm6OIlm4W4jyTwst4odmIXxhCAC5XtcZk02YRtlO0-q20CnEJMVF8PdhcS9XzyY8tinUYeXuPX/pub?start=true&loop=true&delayms=30000)
 * [Верстка](Introduction)
     * [Структура документа](web-page-structure)
     * [:briefcase: Пример](sample)
