@@ -5,6 +5,8 @@
 
 #### ![cap-30] CSS-компонент "Слайдер"
 
+Обратите внимание, что компонент получает ссылки на картинки через CSS-переменные
+
 ![](https://github.com/garevna/wiki/blob/master/media/components-slider.gif?raw=true)
 
 ###### CSS
