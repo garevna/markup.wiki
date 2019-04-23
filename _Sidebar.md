@@ -77,7 +77,7 @@ ___________________________________________________________
 * [Адаптивная верстка](adaptive)
 * [:coffee: @media ( *aspect-ratio* )](https://plnkr.co/edit/NlOu23j2VKIh2oqimlkj?p=preview)
 * [Компонентная верстка](components)
-    * [![cap-20] form](component-Form)
+    * [![cap-20] form](component-form)
     * [![cap-20] slider](component-slider)
 * [:briefcase: Homework](hw-06)
 
