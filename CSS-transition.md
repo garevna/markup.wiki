@@ -111,6 +111,29 @@ ________________________________________________________________________________
 
 #### ![cap-30] 2
 
+![](https://github.com/garevna/wiki/blob/master/media/transition-2.gif?raw=true)
+
+```css
+body { background: #000; }
+.animated {
+    position: fixed;
+    top: calc(100vmin - 150px);
+    left: calc(80vmin - 50px);
+    width: 16vmin;
+    height: 16vmin;
+    border-radius: 50%;
+    background: blue;
+    transition: all 3s 0.2s cubic-bezier(1.0, -0.5, 0.5, 1.0);
+}
+body:hover .animated {
+    transform: translate(-50vw, -70vh) scale(0.5);
+}
+```
+
+________________________________________________________________________________________
+
+#### ![cap-30] 3
+
 ![](https://github.com/garevna/wiki/blob/master/media/transition-1.gif?raw=true)
 
 ```css
