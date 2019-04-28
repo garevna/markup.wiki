@@ -89,7 +89,8 @@ ____________________________________________________________
 #### Занятие 7
 
 * [Grid Layout](grid)
-    * [Именованные диапазоны ячеек](grid-row-and-grid-column)
+    * [Диапазоны ячеек](grid-cells-start-&-end)
+    * [Именованные диапазоны](grid-row-and-grid-column)
 * [jQuery](https://docs.google.com/forms/d/e/1FAIpQLSfgd_u7MwbYGBgLptR7OFKb0x65-_JgA4OblCPWcmfYPNRwqQ/viewform)
 * [![hw-20] Homework](hw-07)
 
