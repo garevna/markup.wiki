@@ -65,6 +65,4 @@ div {
 
 _______________________________________________________________________________________________________________
 
-
-
-
+[![link-20] MDN](https://developer.mozilla.org/ru/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
