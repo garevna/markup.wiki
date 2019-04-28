@@ -5,7 +5,7 @@
 [warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
 [link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 
-## ![ico20] grid-column & grid-row
+## ![ico20] Именованные диапазоны ячеек сетки
 
 Предположим, что мы не хотим, чтобы элементы располагались в ячейках сетки контейнера автоматически в порядке их следования
 
