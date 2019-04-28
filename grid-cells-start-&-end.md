@@ -12,7 +12,7 @@
 <sup>grid-row-start</sup><br>
 <sup>grid-row-end</sup>
 
-#### ![cap-25] 4
+#### ![cap-25] 2
 
 Создадим класс **grid-container**:
 
