@@ -88,6 +88,8 @@ ____________________________________________________________
 
 #### Занятие 7
 
+* [](grid)
+    * []()
 * [Grid Layout](https://developer.mozilla.org/ru/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
 * [Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [jQuery](https://docs.google.com/forms/d/e/1FAIpQLSfgd_u7MwbYGBgLptR7OFKb0x65-_JgA4OblCPWcmfYPNRwqQ/viewform)
