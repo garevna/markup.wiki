@@ -263,4 +263,4 @@ ________________________________________________________________________________
 </body>
 ```
 
-![](https://github.com/garevna/wiki/raw/master/media/hw-07-2.gif?raw=true)
+![](https://github.com/garevna/wiki/raw/master/media/grid-07.gif?raw=true)
