@@ -102,7 +102,7 @@ ____________________________________________________________
 * [Препроцессоры CSS](preprocessors)
 * [<img src="https://sass-scss.ru/assets/img/logos/logo.svg" height="20"/>](https://sass-scss.ru/guide/)
 * [<img width="70px" src="http://icecream.me/uploads/2f3b59bc089f7b32ce107dd793fabe6b.png">](https://www.sassmeister.com/)
-* [SVG](https://www.w3schools.com/CSS/css_grid.asp)
+* [SVG](https://www.w3schools.com/html/html5_svg.asp)
     * [![cap-20] 1](svg-sample-01)
 * [![hw-20] Homework](hw-08)
 
