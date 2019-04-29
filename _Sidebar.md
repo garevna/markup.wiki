@@ -90,7 +90,8 @@ ____________________________________________________________
 
 * [Grid Layout](grid)
     * [Диапазоны ячеек](grid-cells-start-&-end)
-    * [Именованные диапазоны](grid-row-and-grid-column)
+    * [Именованные диапазоны ячеек](grid-row-and-grid-column)
+    * [Именованные области сетки](grid-template-areas)
 * [jQuery](https://docs.google.com/forms/d/e/1FAIpQLSfgd_u7MwbYGBgLptR7OFKb0x65-_JgA4OblCPWcmfYPNRwqQ/viewform)
 * [![hw-20] Homework](hw-07)
 
