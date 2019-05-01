@@ -37,7 +37,7 @@ ___________________________________________________________
 #### Занятие 3
 
 * [Блочная модель](CSS-block-model)
-    * [Блочные и строчные элементы](Block-model:-default-elements-behaviour)
+    * [Блочные и строчные элементы](Block-model-default-elements-behaviour)
     * [Единицы измерения](units)
     * [Вертикальное выравнивание](vertical-align)
     * [Поток](float)
