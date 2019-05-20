@@ -1,5 +1,5 @@
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
 
 # ![ico25] Элементы форм
 
