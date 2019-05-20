@@ -1,9 +1,9 @@
-[cap-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-20.png
-[cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
-[warn-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/warning-25.png
-[ico20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-20.png
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[cap-20]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
+[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
+[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
+[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
+[link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
 
 # ![ico25] ПЕРЕХОДЫ ВНУТРИ СТРАНИЦЫ
 
