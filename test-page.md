@@ -1,5 +1,5 @@
 [footer]: https://github.com/garevna/js-course/raw/master/images/a-level-ico.png?raw=true
-[me]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/myPhoto-40.png "Ⓒ Irina Fylyppova ( garevna ) 2019"
+[me]: https://avatars2.githubusercontent.com/u/19735284?s=40&v=4 "Ⓒ Irina Fylyppova ( garevna ) 2019"
 
 [ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
 [ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
@@ -10,11 +10,10 @@
 [error]: https://github.com/garevna/js-course/blob/master/ico/no_entry-20.png
 [warn]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 [link]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
-[space-800]: https://github.com/garevna/js-course/blob/master/ico/space-800.png
 
 [lesson]: ../lessons/lesson-01.md
 
-| ![ico25] <br/><sup>[**Lesson&nbsp;1**][lesson]</sup> | <h2>Переменные. Типы данных</h2>![space-800]<sup>[• var](#var) [• Типы данных](#dataTypes) [• Динамическая типизация](#dynamo) [• Спецификация ECMAScript](#spec)</sup> | ![me] <br/><sup>[**Занятие&nbsp;1**][lesson]</sup> |
+| ![ico25] <br/><sup>[**Lesson&nbsp;1**][lesson]</sup> | <h2>Переменные. Типы данных</h2><img width="800"/><sup>[• var](#var) [• Типы данных](#dataTypes) [• Динамическая типизация](#dynamo) [• Спецификация ECMAScript](#spec)</sup> | ![me] <br/><sup>[**Занятие&nbsp;1**][lesson]</sup> |
 |:-:|:-:|:-:|
 
 _________________________________________________________________________
