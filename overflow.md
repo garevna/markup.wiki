@@ -6,7 +6,7 @@
 
 # ![ico25] [Текст](CSS-text)
 
-## ![ico20] Атрибут overflow 
+## ![ico20] Свойство overflow 
 
 Мы уже убедились, что контенер для текста может переполняться
 
@@ -34,7 +34,7 @@ p {
 | <img src="https://github.com/garevna/wiki/blob/master/media/text-7.gif?raw=true" width="500"/> |
 |-|
 
-<sup>Для разрешения таких ситуаций есть CSS-атрибут **`overflow`**</sup>
+<sup>Для разрешения таких ситуаций есть CSS-свойство **`overflow`**</sup>
 
 ###### overflow
 
