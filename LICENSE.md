@@ -1,6 +1,6 @@
 **License**
 
-<sup>Copyright (c) 2018 garevna</sup>
+<sup>Copyright (c) 2019 garevna</sup>
 
 Permission is hereby granted, free of charge, to any person to use this couseware and associated documentation files 
 (the "Courseware"), **for self-study process only** with limitation the rights to copy, modify, merge, publish, distribute, 
