@@ -1,1 +1,1 @@
-![](http://garevna.pp.ua/buttons/html-css.png)
+<img src="http://garevna.pp.ua/buttons/html-css.png" width="200">
