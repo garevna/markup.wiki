@@ -7,7 +7,7 @@
 * [![demo] Всемирная паутина](https://docs.google.com/presentation/d/e/2PACX-1vSXwa8ghr_5NE2EQetTBQaVAxrv43s89jNOuXG9E2Pr5i7urEXA_OV64Z4qXidyr9RzbdMprBfkBgs_/pub?start=true&loop=true&delayms=30000)
 
 
-[<sup><sup>&copy; Irina H.Fylyppova 2018</sup></sup>](LICENSE)
+[<sup><sup>&copy; Irina H.Fylyppova 2019</sup></sup>](LICENSE)
 
 ____________________________________________________________________
 
