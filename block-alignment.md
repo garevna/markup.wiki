@@ -72,12 +72,13 @@ ___________________________________________
 ### 3
 
 ~~~html
-~~~
 <body>
     <div class="box">
         <div class="content"></div>
     </div>
 </body>
+~~~
+
 ~~~css
 .box {
     position: absolute;
