@@ -178,3 +178,5 @@ ___________________________________________
     transform: rotateY(8deg) skew(20deg);
 }
 ~~~
+
+![](https://raw.githubusercontent.com/garevna/markup/master/media/css-features-01.gif)
