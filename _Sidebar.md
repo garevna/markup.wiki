@@ -65,6 +65,7 @@ ___________________________________________________________
 * [Свойство **`transition`**](CSS-transition)
 * [Свойство **`tranform`**](CSS-tranform)
     * [![hw-20] Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
+    * [[cap-20] Фичи](block-alignment)
 * [![hw-20] Homework](hw-04)
 
 ___________________________________________________________
