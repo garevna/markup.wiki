@@ -1,9 +1,4 @@
-[ico25]: https://github.com/garevna/js-course/blob/master/ico/a-level-25.png
-[ico20]: https://github.com/garevna/js-course/blob/master/ico/a-level-20.png
-[cap-25]: https://github.com/garevna/js-course/blob/master/ico/coffee-20.png
-[warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
-
-# ![ico25] Блочная модель
+# :mortar_board: Блочная модель
 
 | Блочная модель | <sup>Модель описания элемента как прямоугольного блока посредством установки его размеров, границ и отступов</sup> |
 |-|-|
@@ -15,46 +10,46 @@
 
 <sup>Очистить стили браузеров для всех элементов можно при помощи универсального селектора:</sup>
 
-```css
+~~~css
 * {
     margin: 0;
     padding: 0;
 }
-```
+~~~
 
-![warn-25] Фон элемента распространяется на поля **padding** элемента
+:warning: Фон элемента распространяется на поля **padding** элемента
 
-![warn-25] **padding** не может принимать отрицательных значений
+:warning: **padding** не может принимать отрицательных значений
 
-![warn-25] Внешние отступы всегда остаются прозрачными и через них виден фон родительского элемента
+:warning: Внешние отступы всегда остаются прозрачными и через них виден фон родительского элемента
 
 ![](https://github.com/garevna/wiki/blob/master/media/block-model-01.gif?raw=true)
 
-![warn-25] **margin** может принимать отрицательные значения
+:warning: **margin** может принимать отрицательные значения
 
-![warn-25] Отрицательные значения **margin-top**/**margin-left** смещают элемент вверх / влево
+:warning: Отрицательные значения **margin-top**/**margin-left** смещают элемент вверх / влево
 
-![warn-25] При сдвиге элемента с помощью отрицательных значений **margin** соседние элементы занимают освободившееся пространство
+:warning: При сдвиге элемента с помощью отрицательных значений **margin** соседние элементы занимают освободившееся пространство
 
 
 | Значения отступов |  |
 |:-|-|
 | <sup>**margin-top** - _верхнее_</sup><br/><sup>**margin-right** - _правое_</sup><br/><sup>**margin-bottom** - _нижнее_</sup><br/><sup>**margin-left** - _левое_</sup><br/><br/><sup>**padding-top** - _верхнее_</sup><br/><sup>**padding-right** - _правое_</sup><br/><sup>**padding-bottom** - _нижнее_</sup><br/><sup>**padding-left** - _левое_</sup> | ![](https://github.com/garevna/wiki/blob/master/images/padding.jpg?raw=true) |
 
-![cap-25] 
+:coffee: 
 
 Отступы задаются по ходу часовой стрелки, начиная сверху:
 
-```css
+~~~css
 div {
     margin: 10px 0 20px 30px;
     padding: 10px 20px;
 }
-```
+~~~
 
 _____________________________________________________________________________________
 
-### ![ico25] border
+### :mortar_board: border
 
 Граница, или рамка элемента, задаётся с помощью свойства **_border_**
 
@@ -66,17 +61,17 @@ ________________________________________________________________________________
 
 или одной строкой:
 
-```
+~~~
 border: [style] [width] [color];
-```
+~~~
 
-###### [![cap-25] border](https://codepen.io/garevna-the-bashful/pen/KYeRJz?editors=0100)
+###### :coffee: border](https://codepen.io/garevna-the-bashful/pen/KYeRJz?editors=0100)
 
 | <img src="https://github.com/garevna/wiki/blob/master/media/border-1.gif?raw=true" width="800"/> |
 |-|
 
 
-###### ![cap-25] border-radius
+###### :coffee: border-radius
 
 Кроме того, можно задавать скругление уголков блока с помощью свойства **border-radius**
 
