@@ -1,9 +1,9 @@
-[ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
-[cap-30]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-30.png
+[ico25]: https://garevna.github.io/markup/images/a-level-ico.png
+[cap-30]: https://garevna.github.io/markup/images/coffee-30.png
 
-# ![ico25] [Компонентная вёрстка](components)
+# :mortar_board: [Компонентная вёрстка](components)
 
-#### ![cap-30] CSS-компонент "Слайдер"
+#### :coffee: CSS-компонент "Слайдер"
 
 Обратите внимание, что компонент получает ссылки на картинки через CSS-переменные
 
@@ -11,7 +11,7 @@
 
 ###### CSS
 
-```css
+~~~css
 :root {
     --slide1: url(https://images.pexels.com/photos/1089168/pexels-photo-1089168.jpeg);
     --slide2: url(https://images.pexels.com/photos/9568/summer-sun-yellow-photography.jpg);
@@ -82,12 +82,12 @@
   50%, 75% { left: 10vw; opacity:1; }
   75%, 100% { left: -100vw; opacity:0; }
 }
-```
+~~~
 
 ###### html
 
-```html
+~~~html
 <div class="gallery-slide gallery-slide-1"></div>
 <div class="gallery-slide gallery-slide-2"></div>
 <div class="gallery-slide gallery-slide-3"></div>
-```
+~~~
