@@ -1,6 +1,6 @@
 # Структура html-документа
 
-<img src="http://garevna.pp.ua/html-css/module-01/images/doc_structure.png"/>
+<img src="https://github.com/user-attachments/assets/243d887b-ef05-4bd8-9a0f-48578de56364" width="360" />
 
 Почти все теги языка разметки (html) имеют окрывающую `<div>` и закрывающую `</div>` часть
 
