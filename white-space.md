@@ -4,9 +4,9 @@
 [warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
 
-# ![ico25] [Текст](CSS-text)
+# :mortar_board: [Текст](CSS-text)
 
-## ![ico20] white-space
+## :mortar_board: white-space
 
 Если вы вставите в текст несколько пробелов подряд, браузер по умолчанию будет выводить их как один единственный пробел
 
