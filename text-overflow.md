@@ -4,9 +4,9 @@
 [warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
 
-# ![ico25] Текст
+# :mortar_board: Текст
 
-## ![ico20] text-overflow 
+## :mortar_board: text-overflow 
 
 Теперь рассмотрим ситуацию, когда отображается только часть текста, а то, что выходит за пределы контейнера, обрезается
 
