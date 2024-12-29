@@ -1,4 +1,4 @@
-# Структура html-документа
+# <img src="https://github.com/user-attachments/assets/469fa8f8-b1a7-436b-8cea-a771282bac9c" width="64" /> Структура html-документа
 
 <img src="https://github.com/user-attachments/assets/243d887b-ef05-4bd8-9a0f-48578de56364" width="360" />
 
