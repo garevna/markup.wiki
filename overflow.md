@@ -4,9 +4,9 @@
 [warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 
 
-# ![ico25] [Текст](CSS-text)
+# :mortar_board: [Текст](CSS-text)
 
-## ![ico20] Свойство overflow 
+## :mortar_board: Свойство overflow 
 
 Мы уже убедились, что контенер для текста может переполняться
 
