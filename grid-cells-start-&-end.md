@@ -4,7 +4,7 @@
 [warn-25]: https://github.com/garevna/js-course/blob/master/ico/warning.png
 [link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
 
-## ![ico25] Диапазоны ячеек сетки
+## <img src="https://github.com/user-attachments/assets/469fa8f8-b1a7-436b-8cea-a771282bac9c" width="64" /> Диапазоны ячеек сетки
 
 <sup>repeat()</sup><br>
 <sup>grid-column-start</sup><br>
