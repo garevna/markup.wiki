@@ -1,7 +1,7 @@
 [ico25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/a-level-25.png
 [cap-25]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/coffee-25.png
 
-## ![ico25] Псевдокласс `:root`
+## :mortar_board: Псевдокласс `:root`
 
 соответствует корневому элементу дерева документа ( `<html>` )
 
@@ -24,7 +24,7 @@ html {
 
 ____________________________________________________________________________________
 
-## ![ico25] CSS variables
+## :mortar_board: CSS variables
 
 #### ![cap-25] 1
 
